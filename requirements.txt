@@ -1,0 +1,31 @@
+# Framework principal
+langchain==0.3.13
+langchain-community==0.3.13
+langchain-groq==0.2.1
+langchain-pinecone==0.2.0
+langchain-google-genai==2.0.8
+
+# Vector store y embeddings
+pinecone-client==5.0.1
+google-generativeai==0.8.3
+google-genai>=0.2.0
+
+# LLM
+groq==0.13.0
+
+# Document loaders
+pypdf==5.1.0
+python-docx==1.1.2
+python-pptx==1.0.2
+unstructured==0.16.9
+unstructured[local-inference]==0.16.9
+
+# Audio processing
+gtts==2.5.4
+
+# Frontend
+streamlit==1.41.1
+
+# Utilidades
+requests==2.32.3
+python-dotenv==1.0.1
