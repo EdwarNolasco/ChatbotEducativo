@@ -8,7 +8,7 @@ Sistema de chatbot RAG (Retrieval-Augmented Generation) diseñado para cursos ed
 - 🌐 **Integración con Moodle** vía API REST
 - 🧠 **RAG Pipeline** con LangChain
 - 🎤 **Entrada por voz** (STT con Whisper)
-- 🔊 **Salida por voz** (TTS)
+- 🔊 **Salida por voz** (TTS - Web Speech API)
 - 🎨 **Interfaz accesible** con Streamlit
 
 ## 🏗️ Arquitectura
@@ -36,7 +36,6 @@ Sistema de chatbot RAG (Retrieval-Augmented Generation) diseñado para cursos ed
 
 \`\`\`bash
 git clone <repo-url>
-cd educational-rag-chatbot
 \`\`\`
 
 ### 2. Instalar dependencias
@@ -166,29 +165,3 @@ En `rag_pipeline.py`, edita `self.prompt_template`
 - [Groq API](https://console.groq.com/docs)
 - [Pinecone Docs](https://docs.pinecone.io/)
 - [Streamlit Docs](https://docs.streamlit.io/)
-
-## 🤝 Contribuciones
-
-Las contribuciones son bienvenidas. Por favor:
-
-1. Fork el repositorio
-2. Crea una rama para tu feature
-3. Commit tus cambios
-4. Push y crea un Pull Request
-
-## 📄 Licencia
-
-MIT License - Libre para uso educativo y comercial
-
-## 💡 Próximas Mejoras
-
-- [ ] Soporte para más formatos (videos, audios)
-- [ ] Integración con más LMS (Canvas, Blackboard)
-- [ ] Análisis de sentimiento en preguntas
-- [ ] Dashboard de analytics
-- [ ] Modo offline
-- [ ] Exportar conversaciones
-
----
-
-**Desarrollado con ❤️ para educación inclusiva**
