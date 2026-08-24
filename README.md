@@ -1,17 +1,17 @@
-# 🎓 Chatbot RAG Educativo
+# Chatbot RAG Educativo
 
 Sistema de chatbot RAG (Retrieval-Augmented Generation) diseñado para cursos educativos con accesibilidad integrada.
 
-## ✨ Características
+## Características
 
-- 📚 **Indexación automática** de múltiples formatos (PDF, Word, PPTX, HTML)
-- 🌐 **Integración con Moodle** vía API REST
-- 🧠 **RAG Pipeline** con LangChain
-- 🎤 **Entrada por voz** (STT con Whisper)
-- 🔊 **Salida por voz** (TTS - Web Speech API)
-- 🎨 **Interfaz accesible** con Streamlit
+-  **Indexación automática** de múltiples formatos (PDF, Word, PPTX, HTML)
+-  **Integración con Moodle** vía API REST
+-  **RAG Pipeline** con LangChain
+-  **Entrada por voz** (STT con Whisper)
+-  **Salida por voz** (TTS - Web Speech API)
+-  **Interfaz accesible** con Streamlit
 
-## 🏗️ Arquitectura
+## Arquitectura
 
 \`\`\`
 ┌─────────────┐
@@ -30,7 +30,7 @@ Sistema de chatbot RAG (Retrieval-Augmented Generation) diseñado para cursos ed
 └──────┘ └──────┘ └────────┘ └──────┘
 \`\`\`
 
-## 🚀 Instalación
+## Instalación
 
 ### 1. Clonar repositorio
 
@@ -57,7 +57,7 @@ cp .env.example .env
 streamlit run scripts/app.py
 \`\`\`
 
-## 🔑 API Keys Necesarias
+## API Keys Necesarias
 
 ### Groq (LLM y STT)
 1. Visita [console.groq.com](https://console.groq.com)
@@ -79,7 +79,7 @@ streamlit run scripts/app.py
 2. Habilita servicios web y genera token
 3. Agrega a `.env`: `MOODLE_URL` y `MOODLE_TOKEN`
 
-## 📖 Uso
+## Uso
 
 ### Subir documentos
 
@@ -109,7 +109,7 @@ streamlit run scripts/app.py
 - Marca "Escuchar respuesta" para TTS
 - El audio se generará automáticamente
 
-## 🛠️ Personalización
+## Personalización
 
 ### Ajustar chunking
 
@@ -137,14 +137,14 @@ self.llm = ChatGroq(
 
 En `rag_pipeline.py`, edita `self.prompt_template`
 
-## 🎯 Casos de Uso
+## Casos de Uso
 
-- 📚 **Asistente de estudio**: Responde preguntas sobre material del curso
-- 🔍 **Búsqueda semántica**: Encuentra información relevante rápidamente
-- ♿ **Accesibilidad**: Estudiantes con discapacidades visuales o de lectura
-- 🌍 **Multilingüe**: Soporta múltiples idiomas (configurable)
+-  **Asistente de estudio**: Responde preguntas sobre material del curso
+-  **Búsqueda semántica**: Encuentra información relevante rápidamente
+-  **Accesibilidad**: Estudiantes con discapacidades visuales o de lectura
+-  **Multilingüe**: Soporta múltiples idiomas (configurable)
 
-## 🐛 Solución de Problemas
+## Solución de Problemas
 
 ### Error de conexión a Pinecone
 - Verifica que el API key sea correcto
@@ -159,7 +159,7 @@ En `rag_pipeline.py`, edita `self.prompt_template`
 - Verifica formato de audio (WAV, MP3, OGG)
 - Asegúrate de que el archivo no esté corrupto
 
-## 📚 Recursos
+## Recursos
 
 - [LangChain Docs](https://python.langchain.com/)
 - [Groq API](https://console.groq.com/docs)
